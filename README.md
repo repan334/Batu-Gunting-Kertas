@@ -1,2 +1,2 @@
 # Batu-Gunting-Kertas
-Game batu-gunting-kertas sederhana dengan php
+Game batu-gunting-kertas sederhana dengan kotlin
